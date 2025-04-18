@@ -146,7 +146,7 @@ type(scope): short message
 | `ci`       | CI pipeline/configuration changes           |
 | `revert`   | Reverting a previous commit                 |
 
-![image](https://github.com/user-attachments/assets/aeeb6b7a-1b05-4a9e-85b1-734d8da884e8)
+![image](https://github.com/user-attachments/assets/21a89639-9d4b-4b8e-a5d2-6420ebdb0cc4)
 
 ### Real Examples:
 ```bash
